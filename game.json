@@ -1,71 +1,83 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
-  "title": "Fishing Game",
-  "description": "Keep the bobbing catch zone on a slippery fish until the line meter fills up in this free, relaxing one-button fishing game.",
-  "about": "Fishing Game turns the most tense moment of fishing into a quick, tactile mini-game. A fish darts up and down inside a tall glass tank next to your rod, and you control a light catch zone that rises while you hold and sinks as soon as you let go.\n\nKeep the fish inside the zone and the meter beside the tank fills up while the reel spins and the line pulls tight. Let it slip away and the meter drains, so every catch is a small battle of rhythm and patience. The zone has weight and bounces off the bottom, which makes gentle, well-timed presses much better than frantic tapping.\n\nFill the meter to land the fish with a Nice Catch banner. Land it without letting the meter sink much below where it started and you earn a Perfect too. Every round is timed, and the game remembers how many fish you have landed and your fastest catch, so there is always a record to beat.",
-  "howToPlay": "Hold down the mouse button, touch and hold anywhere on the screen, or hold any key to lift the catch zone, and release to let it sink. The round and its timer start with your first press. Keep the fish inside the zone to fill the meter on the right; while the fish is outside, the meter drains. Fill the meter to the top to land the fish, then press Fish again, tap the banner or press Enter for the next round.",
+  "about": "Dawn at the end of the dock, and something is biting. Fishing Game turns the fight with a hooked fish into a one-button duel: the fish darts up and down in the highlighted water column, and you steer a dashed catch hoop that rises while you hold and sinks the moment you let go.\n\nKeep the fish inside the hoop and the catch meter fills; let it slip out and the meter drains. Fill it to 100% to land the fish — but in Classic and Trophy modes, draining to 0% means it escapes. Land a fish without letting the meter drop below the dashed Perfect line and you earn a Perfect, building a streak worth bonus points.\n\nEight original species swim here, from the humble Pebble Minnow to the rare Moon Sturgeon, each with its own shape, pattern, weight and temper — plus the odd sunken treasure chest. Your species log, fastest catch and best scores are saved, so there is always a record to beat.",
+  "author": "PewPlay",
+  "category": "Casual",
   "controls": [
     {
-      "input": "Hold Click / Touch",
-      "action": "Lift the catch zone"
+      "action": "Lift the catch hoop",
+      "input": "Hold Click / Touch"
     },
     {
-      "input": "Hold any key (e.g. Space)",
-      "action": "Lift the catch zone"
+      "action": "Lift the catch hoop",
+      "input": "Hold Space / ↑ / W"
     },
     {
-      "input": "Release",
-      "action": "Let the catch zone sink"
+      "action": "Let the hoop sink",
+      "input": "Release"
     },
     {
-      "input": "Fish again / Enter",
-      "action": "Start the next round"
+      "action": "Fish again after a catch",
+      "input": "Enter"
+    },
+    {
+      "action": "Pause",
+      "input": "Esc / P"
+    },
+    {
+      "action": "Sound on or off",
+      "input": "M"
     }
   ],
-  "tips": [
-    "Use short, repeated presses to hover the zone instead of holding it down the whole time.",
-    "Let go a little before the zone reaches the fish, because it keeps drifting upward for a moment.",
-    "When the fish heads to the bottom, simply release and let the zone fall with it.",
-    "For a Perfect, grab the fish quickly at the start: the meter must not drop far below its starting level.",
-    "There is no time limit, so if the meter drains you can always win it back; only your best time suffers."
-  ],
+  "cover": "cover.png",
+  "description": "Hold to lift the catch hoop, release to let it sink, and keep the darting fish inside until the meter fills in this free one-button fishing game.",
   "faq": [
     {
-      "question": "Is Fishing Game free to play?",
-      "answer": "Yes. Fishing Game is completely free and runs in your browser with no download or sign-up."
+      "answer": "Yes, it is completely free and runs in your browser with nothing to install.",
+      "question": "Is Fishing Game free to play?"
     },
     {
-      "question": "Can I play Fishing Game on a phone or tablet?",
-      "answer": "Yes. Touch and hold anywhere on the screen to lift the catch zone and lift your finger to let it sink. The scene scales to fill the screen in portrait and landscape."
+      "answer": "Yes. Touch and hold anywhere to lift the hoop and lift your finger to let it sink. It works in portrait and landscape.",
+      "question": "Can I play on a phone or tablet?"
     },
     {
-      "question": "Can I lose a fish?",
-      "answer": "No. The meter can drain to empty, but the fish never escapes, so you can keep trying until you fill the meter and land it."
+      "answer": "In Classic and Trophy modes, yes: if the catch meter drains to 0% the fish slips away. In Gentle mode the fish never escapes, so you can always win it back.",
+      "question": "Can the fish escape?"
     },
     {
-      "question": "How do I get a Perfect?",
-      "answer": "Land the fish without letting the meter fall much below the level it starts at. The Nice Catch banner then shows an extra Perfect sign."
+      "answer": "Gentle gives you a bigger hoop, calmer fish and no escapes. Classic is the standard fight. Trophy shrinks the hoop, speeds the fish up, drains the meter faster and pays 1.5x points.",
+      "question": "What is the difference between Gentle, Classic and Trophy?"
     },
     {
-      "question": "Are my records saved?",
-      "answer": "Yes. The number of fish you have landed and your fastest catch time are saved in your browser on this device."
+      "answer": "Eight, from the Pebble Minnow to the five-star Moon Sturgeon, plus a rare sunken treasure chest. Your species log with counts and best weights is saved in your browser.",
+      "question": "How many species are there?"
+    },
+    {
+      "answer": "Yes. Every species has its own shape and pattern (dots, stripes, rings, chevrons, patches, a wave, stars, a crescent), the hoop is a dashed band with arrows and a tick when the fish is inside, and the meter is labelled with a percentage and a dashed Perfect line.",
+      "question": "I am colorblind. Can I still play?"
     }
   ],
-  "category": "Casual",
+  "howToPlay": "Hold anywhere on the screen, or hold Space, to lift the dashed catch hoop; release to let it sink. The fight starts with your first hold. Keep the fish inside the hoop to fill the catch meter to 100% and land it. Outside the hoop the meter drains: at 0% the fish escapes, except in Gentle mode where it never does. Stay above the dashed line on the meter for a Perfect catch.",
+  "orientation": "any",
+  "playMode": "SinglePlayer",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
+  ],
   "tags": [
     "fishing",
     "timing",
     "one button",
     "relaxing",
-    "skill"
+    "colorblind friendly"
   ],
-  "author": "PewPlay",
-  "playMode": "SinglePlayer",
-  "orientation": "any",
-  "cover": "cover.png",
-  "screenshots": [
-    "screenshots/1.png",
-    "screenshots/2.png",
-    "screenshots/3.png"
-  ]
+  "tips": [
+    "Feather the hold with short presses to hover the hoop; holding flat out pins it to the surface.",
+    "The hoop has weight and keeps drifting after you release, so let go a little before it reaches the fish.",
+    "A white chevron next to the fish shows which way it is about to dart.",
+    "For a Perfect, grab the fish quickly at the start: the meter must never drop below the dashed line.",
+    "Deep, slow fish like the Bubble Carp reward patience; the Star Trout and Moon Sturgeon need constant small corrections."
+  ],
+  "title": "Fishing Game"
 }
