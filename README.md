@@ -14,7 +14,8 @@ Hold anywhere on the screen, or hold Space, to lift the dashed catch hoop; relea
 | Hold Space / ↑ / W | Lift the catch hoop |
 | Release | Let the hoop sink |
 | Enter | Fish again after a catch |
-| Esc / P | Pause |
+| Esc / P | Pause (Esc leaves fullscreen first) |
+| Red button, top-right | Fullscreen on or off |
 | M | Sound on or off |
 
 ## Run it locally
