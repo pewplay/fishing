@@ -21,12 +21,16 @@
       "input": "Enter"
     },
     {
-      "action": "Pause",
+      "action": "Pause (Esc leaves fullscreen first)",
       "input": "Esc / P"
     },
     {
       "action": "Sound on or off",
       "input": "M"
+    },
+    {
+      "input": "Red button, top-right",
+      "action": "Fullscreen on or off"
     }
   ],
   "cover": "cover.png",
@@ -37,7 +41,7 @@
       "question": "Is Fishing Game free to play?"
     },
     {
-      "answer": "Yes. Touch and hold anywhere to lift the hoop and lift your finger to let it sink. It works in portrait and landscape.",
+      "answer": "Yes. Touch and hold anywhere to lift the hoop and lift your finger to let it sink — no buttons to hunt for. It works in portrait and landscape, with a red fullscreen button top-right.",
       "question": "Can I play on a phone or tablet?"
     },
     {
